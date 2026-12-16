@@ -60,7 +60,7 @@
 			<text class="lang-name" x="15" y="10">
 				C - 39.50%
 			</text>
-			<text class="delta-arrow" dx="125" y="10" style="opacity: 85.40%">
+			<text class="delta-arrow" dx="125" y="10" style="opacity: 0.00%">
 				↑
 			</text>
 		</svg><svg y="25%" x="0%">
@@ -100,7 +100,7 @@
 			<text class="lang-name" x="15" y="10">
 				Makefile - 3.53%
 			</text>
-			<text class="delta-arrow" dx="125" y="10" style="opacity: 28.65%">
+			<text class="delta-arrow" dx="125" y="10" style="opacity: 0.00%">
 				↑
 			</text>
 		</svg><svg y="50%" x="50%">
@@ -108,7 +108,7 @@
 			<text class="lang-name" x="15" y="10">
 				Shell - 1.97%
 			</text>
-			<text class="delta-arrow" dx="125" y="10" style="opacity: 34.96%">
+			<text class="delta-arrow" dx="125" y="10" style="opacity: 0.00%">
 				↑
 			</text>
 		</svg><svg y="75%" x="50%">
